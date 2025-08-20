@@ -21,7 +21,7 @@ def should_call_places(state: Dict[str, Any]) -> str:
 def create_graph() -> StateGraph:
     """Create a new LangGraph workflow"""
     # Create a new graph with Dict state type
-    graph = StateGraph(state_type=Dict)
+    graph = StateGraph(Dict)
     
     # Add nodes to the graph
     graph.add_node("router", router_node)
