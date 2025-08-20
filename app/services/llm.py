@@ -1,3 +1,4 @@
+#Using groq api
 from typing import AsyncGenerator
 from groq import Groq
 from app.core.config import settings
