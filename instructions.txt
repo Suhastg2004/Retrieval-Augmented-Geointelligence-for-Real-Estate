@@ -1,0 +1,30 @@
+Open Terminal 1:
+- Navigate to RAG -> app
+- run uvicorn app.api.websocket:app --reload --port 8000
+- The application shold be started
+desired output : 
+(.venv) C:\Users\suhas\Downloads\Gen_AI_Project\Retrieval-Augmented-Geointelligence-for-Real-Estate>uvicorn app.api.websocket:app --reload --port 8000
+INFO:     Will watch for changes in these directories: ['C:\\Users\\suhas\\Downloads\\Gen_AI_Project\\Retrieval-Augmented-Geointelligence-for-Real-Estate']
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [10580] using WatchFiles
+INFO:     Started server process [26988]
+INFO:     Waiting for application startup.
+2026-01-16 09:02:06,761 - app.core.logging - INFO - Initializing Real Estate Assistant...
+2026-01-16 09:02:06,783 - app.core.logging - INFO - Loaded index with dimension: 8
+2026-01-16 09:02:06,803 - app.core.logging - INFO - Loaded index from ./app/data/index.faiss
+2026-01-16 09:02:06,804 - app.core.logging - INFO - Vector database ready
+INFO:     Application startup complete.
+
+
+
+Open Terminal 2:
+- Navigate to RAG -> ui
+- The run streamlit run ui/streamlit_app.py
+- The front end should start working 
+desired output : 
+(.venv) C:\Users\suhas\Downloads\Gen_AI_Project\Retrieval-Augmented-Geointelligence-for-Real-Estate>streamlit run ui/streamlit_app.py
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8501
+  Network URL: http://192.168.0.109:8501
